@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Licuri Labs</title>
+    <meta name="description" content="Licuri Labs é um estúdio de startups de Maceió que cria produtos digitais a partir de problemas reais do Nordeste.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Syne:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#131311);--ink:light-dark(#1E1D19,#F4F1EA);--muted:light-dark(#6b6a63,#a9a69c);--line:light-dark(#e8e5dd,#2a2925);--verde:light-dark(#0B3C2B,#8fb79a);--ouro:#E07A2B;--terra:#1E1D19}
+      :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+      *{box-sizing:border-box;min-width:0}
+      html{scroll-behavior:smooth;scroll-padding-top:80px}
+      body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+      h1,h2,h3{font-family:Syne,"Plus Jakarta Sans",sans-serif;font-weight:600;margin:0;letter-spacing:-.025em}
+      a{color:inherit}
+      .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+      .pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line)}
+      .pill.ouro{background:var(--ouro);border-color:var(--ouro);color:var(--terra)}
+      a:focus-visible,button:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
+      .dot{width:8px;height:8px;border-radius:50%;background:var(--verde);display:inline-block}
+      @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+    </style>
+    <script>try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('ll-intro'))document.documentElement.classList.add('intro')}catch(e){}</script>
+    <style>
+      #intro{display:none}
+      .intro #intro{display:grid;place-items:center;position:fixed;inset:0;z-index:50;background:var(--bg)}
+      #intro svg{width:132px;height:132px;overflow:visible;transform-origin:0 0}
+      .intro .brand img{opacity:0}
+      .intro .hero h1,.intro .hero .sub{visibility:hidden}
+      .hero .ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+      .hero .ln>span{display:inline-block;transform:translateY(108%);transition:transform 1s cubic-bezier(.16,.8,.2,1)}
+      .hero.go .ln>span{transform:none}
+      .hero .sub{transition:opacity .8s ease .5s}
+      .hero.split .sub{opacity:0}.hero.go .sub{opacity:1!important}
+    </style>
+  </head>
+  <body>
+    <div id="intro" aria-hidden="true"></div>
+    
+    <style>
+      .top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
+      .top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+      .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Syne,sans-serif;font-weight:600;font-size:18px;letter-spacing:-.02em}
+      .brand img{width:28px;height:28px}
+      .top nav{display:flex;gap:26px;margin-left:auto;font-size:14px;color:var(--muted)}
+      .top nav a{text-decoration:none}.top nav a:hover{color:var(--ink)}
+      @media(max-width:760px){.top nav{display:none}.top .pill{margin-left:auto}}
+    </style>
+
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="#inicio" aria-label="Licuri Labs, início"><img src="assets/favicon.svg" alt="">Licuri Labs</a>
+        <nav aria-label="Seções"><a href="#projetos">Projetos</a><a href="#como">Como trabalhamos</a><a href="#fundador">Fundador</a></nav>
+        <a class="pill ouro" href="#contato">Solicitar proposta</a>
+      </div>
+    </header>
+
+    <style>
+      .hero{padding:clamp(72px,14vh,160px) 0 clamp(56px,9vh,96px)}
+      .hero h1{font-size:clamp(46px,9.2vw,128px);line-height:.98;max-width:13ch}
+      .hero .sub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;margin-top:clamp(32px,5vw,56px)}
+      .hero p{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:44ch;margin:0}
+      .status{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--muted);white-space:nowrap}
+      @media(max-width:700px){.hero .sub{grid-template-columns:1fr}}
+    </style>
+
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <h1>Fazer existir o que ainda não existe.</h1>
+        <div class="sub">
+          <p>Estúdio de startups de Maceió. Partimos de problemas reais do Nordeste, construímos do zero e só fazemos crescer o que se prova.</p>
+          <span class="status"><span class="dot"></span>Aceitando novos projetos para 2027</span>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .sec{padding:clamp(48px,7vw,96px) 0}
+      .head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:28px}
+      .sec h2{font-size:clamp(28px,3.2vw,40px)}
+      .filt{display:flex;flex-wrap:wrap;gap:4px}
+      .filt button{font:500 14px "Plus Jakarta Sans",sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:none;color:var(--muted);cursor:pointer}
+      .filt button[aria-pressed=true]{color:var(--ink);background:light-dark(#f2f0ea,#22211d)}
+      .idx{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+      .idx>li{border-bottom:1px solid var(--line)}
+      .row{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) 150px 170px 28px;align-items:center;gap:20px;width:100%;padding:26px 0;cursor:pointer}
+      .row h3{font-size:clamp(26px,3.6vw,46px);line-height:1.05;transition:transform .35s ease}
+      .row:hover h3{transform:translateX(8px)}
+      .row .l{font-size:14px;color:var(--muted)}
+      .dots{display:flex;align-items:center;gap:5px;font-size:14px;color:var(--muted)}
+      .dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+      .dots i.on{background:var(--verde)}.dots i.now{background:var(--ouro)}
+      .dots b{font-weight:500;margin-left:6px;color:var(--ink)}
+      .plus{width:28px;height:28px;position:relative}
+      .plus::before,.plus::after{content:"";position:absolute;left:6px;right:6px;top:13px;height:1.5px;background:var(--ink);transition:transform .3s}
+      .plus::after{transform:rotate(90deg)}
+      .row[aria-expanded=true] .plus::after{transform:rotate(0)}
+      .det{display:grid;grid-template-columns:minmax(0,1fr) 348px;gap:20px;overflow:hidden;max-height:0;transition:max-height .45s ease}
+      .open .det{max-height:420px}
+      .det>div{padding-bottom:32px}
+      .det p{margin:0;color:var(--muted);max-width:60ch}
+      .det .meta{font-size:14px;color:var(--muted)}
+      .det .meta strong{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+      .det .meta+.meta{margin-top:14px}
+      .det a{font-weight:600;color:var(--verde)}
+      @media(max-width:760px){.row{grid-template-columns:minmax(0,1fr) 28px;gap:10px}.row .l,.row .dots{grid-row:2;grid-column:1}.row .dots{justify-content:flex-start;margin-top:-6px}.row .l{display:none}.det{grid-template-columns:1fr}.open .det{max-height:640px}}
+    </style>
+
+    <section class="sec" id="projetos">
+      <div class="wrap">
+        <div class="head"><h2>Projetos</h2><div class="filt" role="group" aria-label="Filtrar por linha" id="filt"></div></div>
+        <ul class="idx" id="idx" aria-live="polite"><li><p>Carregando projetos…</p></li></ul>
+        <p class="note" style="font-size:14px;color:var(--muted);margin:16px 0 0">Os pontos mostram o estágio de cada projeto: ideia, validação, protótipo, MVP e no ar.</p>
+      </div>
+    </section>
+
+    <style>
+      .how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;border-top:1px solid var(--line);padding-top:32px}
+      .how h3{font-size:19px;letter-spacing:-.01em;margin-bottom:8px}
+      .how p{margin:0;color:var(--muted);font-size:15px}
+      @media(max-width:900px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
+      @media(max-width:520px){.how{grid-template-columns:1fr}}
+    </style>
+
+    <section class="sec" id="como">
+      <div class="wrap">
+        <div class="head"><h2>Como trabalhamos</h2></div>
+        <div class="how">
+          <div><h3>Problema antes de tecnologia</h3><p>Cada projeto nasce de uma dor observada de perto, não de uma ferramenta procurando uso.</p></div>
+          <div><h3>MVP enxuto</h3><p>Entregamos o mínimo que testa a hipótese e decidimos com dados se vale crescer.</p></div>
+          <div><h3>Base reaproveitada</h3><p>Apps em Flutter, APIs em FastAPI, IA aplicada e funcionamento sem internet passam de um projeto para o outro.</p></div>
+          <div><h3>Acessibilidade por padrão</h3><p>Produtos pensados também para pessoas com deficiência, desde o primeiro protótipo.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .fund{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px 72px;border-top:1px solid var(--line);padding-top:32px}
+      .fund h3{font-size:26px}
+      .fund .bio{color:var(--muted);margin:12px 0 0;max-width:40ch}
+      .exp{list-style:none;margin:0;padding:0}
+      .exp li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+      .exp li:first-child{padding-top:0}
+      .exp .org{color:var(--verde);font-weight:600}
+      .exp span{color:var(--muted)}
+      .exp strong{color:var(--ink);font-weight:600}
+      .stackline{font-size:14px;color:var(--muted);margin:20px 0 0}
+      @media(max-width:760px){.fund{grid-template-columns:1fr}.exp li{grid-template-columns:1fr;gap:2px}}
+    </style>
+
+    <section class="sec" id="fundador">
+      <div class="wrap">
+        <div class="head"><h2>Quem está por trás</h2></div>
+        <div class="fund">
+          <div><h3>Karllisson Henrique</h3><p class="bio">Fundador, desenvolvedor full-stack e estudante de Engenharia da Computação na UFAL.</p></div>
+          <div>
+            <ul class="exp">
+              <li><span class="org">Toca / UFAL</span><span><strong>Acessibilidade em acervos culturais.</strong> App e sistema de gestão para acessibilidade em museus de Maceió.</span></li>
+              <li><span class="org">NEES / UFAL</span><span><strong>Validação de publicações digitais.</strong> Validador automático de obras EPUB, com verificação estrutural, proteção contra arquivos maliciosos e veredito com evidência auditável.</span></li>
+              <li><span class="org">EASY / UFAL</span><span><strong>Automação judicial.</strong> Automações de ponta a ponta para a Justiça Federal em Alagoas.</span></li>
+              <li><span class="org">Doity</span><span><strong>Plataformas de eventos.</strong> Checkout unificado e pipelines de relatórios financeiros.</span></li>
+            </ul>
+            <p class="stackline">Python, PHP, Java, Dart/Flutter, TypeScript, PostgreSQL, MySQL, Docker e IA generativa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .cta{padding:clamp(56px,8vw,104px) 0 clamp(48px,6vw,72px)}
+      .cta h2{font-size:clamp(28px,3.2vw,40px);line-height:1.1;max-width:22ch}
+      .cta .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+      footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:28px;padding-bottom:36px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+    </style>
+
+    <section class="cta" id="contato">
+      <div class="wrap">
+        <h2>Tem um problema que ainda não tem solução?</h2>
+        <div class="acts">
+          <a class="pill ouro" href="https://www.linkedin.com/in/karllisson-henrique">Falar pelo LinkedIn</a>
+          <a class="pill" href="https://github.com/Licuri-Labs">Ver no GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <footer><div class="wrap"><span>© 2026 Licuri Labs</span><span>Maceió, Alagoas</span></div></footer>
+
+    <script>
+    {
+      const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      const idx=document.getElementById('idx'), filt=document.getElementById('filt');
+      let dados=null, filtro='Todas';
+      const item=(p,i)=>{
+        const st=dados.estagios, n=st.length;
+        const dots=st.map((s,k)=>`<i class="${k<p.estagio?'on':k===p.estagio?'now':''}"></i>`).join('');
+        const links=[p.repo&&`<a href="${esc(p.repo)}">Ver código</a>`,p.demo&&`<a href="${esc(p.demo)}">Ver demonstração</a>`].filter(Boolean).join(' &nbsp; ');
+        return `<li><button class="row" aria-expanded="false" aria-controls="d${i}">
+          <h3>${esc(p.nome)}</h3><span class="l">${esc(p.linha)}</span>
+          <span class="dots" aria-label="Estágio ${p.estagio+1} de ${n}: ${esc(st[p.estagio])}">${dots}<b>${esc(st[p.estagio])}</b></span><span class="plus" aria-hidden="true"></span></button>
+          <div class="det" id="d${i}"><div><p>${esc(p.resumo)}</p>${links?`<p style="margin-top:14px">${links}</p>`:''}</div>
+          <div><p class="meta"><strong>Situação</strong>${esc(p.nota)}</p>${p.stack.length?`<p class="meta"><strong>Tecnologias</strong>${p.stack.map(esc).join(', ')}</p>`:''}</div></div></li>`;
+      };
+      const render=()=>{
+        idx.innerHTML=dados.projetos.map((p,i)=>(filtro==='Todas'||p.linha===filtro)?item(p,i):'').join('');
+        filt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===filtro)));
+      };
+      idx.addEventListener('click',e=>{const b=e.target.closest('.row');if(!b)return;const li=b.parentElement;const o=!li.classList.contains('open');li.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));});
+      fetch('projects.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+        dados=d;
+        const linhas=['Todas',...new Set(d.projetos.map(p=>p.linha))];
+        filt.innerHTML=linhas.map(l=>`<button type="button" data-l="${esc(l)}" aria-pressed="false">${esc(l)}</button>`).join('');
+        filt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filtro=b.dataset.l;render();});
+        render();
+      }).catch(()=>{idx.innerHTML='<li><p>Não foi possível carregar os projetos. Abra o site por um servidor (GitHub Pages ou <code>python3 -m http.server</code>).</p></li>';});
+    }
+    </script>
+
+    <script>
+    {
+      const root=document.documentElement;
+      /* ---------- Entrada orquestrada ---------- */
+      const heroEl=document.querySelector('.hero'), h1=heroEl.querySelector('h1'), original=h1.textContent;
+      const splitLines=()=>{
+        const words=original.trim().split(/\s+/);
+        h1.innerHTML=words.map(w=>`<span class="w">${w}</span>`).join(' ');
+        const lines=[];let top=null;
+        h1.querySelectorAll('.w').forEach(s=>{if(s.offsetTop!==top){lines.push([]);top=s.offsetTop}lines[lines.length-1].push(s.textContent)});
+        h1.innerHTML=lines.map((l,i)=>`<span class="ln"><span style="transition-delay:${i*110}ms">${l.join(' ')}</span></span>`).join('');
+        heroEl.classList.add('split');
+      };
+      const reveal=()=>{
+        splitLines();h1.style.visibility='visible';
+        requestAnimationFrame(()=>requestAnimationFrame(()=>heroEl.classList.add('go')));
+        setTimeout(()=>{h1.textContent=original;heroEl.classList.remove('split')},1800);
+      };
+      if(root.classList.contains('intro')){
+        const ov=document.getElementById('intro'), logo=document.querySelector('.brand img');
+        const finish=()=>{root.classList.remove('intro');ov.remove();try{sessionStorage.setItem('ll-intro','1')}catch(e){}};
+        const safety=setTimeout(()=>{finish();reveal()},5000);
+        Promise.all([fetch('assets/favicon.svg').then(r=>r.text()),document.fonts?document.fonts.ready:Promise.resolve()]).then(([svg])=>{
+          ov.innerHTML=svg;const el=ov.querySelector('svg');el.removeAttribute('width');el.removeAttribute('height');
+          const paths=[...el.querySelectorAll('path')];
+          const anims=paths.map(p=>{const g=p.closest('g'),c=g&&g.getAttribute('fill')||'#0B3C2B',L=p.getTotalLength();
+            Object.assign(p.style,{stroke:c,strokeWidth:12,fillOpacity:0,strokeDasharray:L,strokeDashoffset:L});
+            return p.animate([{strokeDashoffset:L},{strokeDashoffset:0}],{duration:1300,easing:'cubic-bezier(.6,0,.3,1)',fill:'forwards'}).finished
+              .then(()=>p.animate([{fillOpacity:0},{fillOpacity:1}],{duration:380,fill:'forwards'}).finished);});
+          return Promise.all(anims).then(()=>{
+            const a=el.getBoundingClientRect(), b=logo.getBoundingClientRect(), s=b.width/a.width;
+            ov.animate([{backgroundColor:getComputedStyle(ov).backgroundColor},{backgroundColor:'transparent'}],{duration:700,fill:'forwards',easing:'ease'});
+            return el.animate([{transform:'none'},{transform:`translate(${b.left-a.left}px,${b.top-a.top}px) scale(${s})`}],{duration:750,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'}).finished;
+          });
+        }).then(()=>{clearTimeout(safety);finish();reveal()}).catch(()=>{clearTimeout(safety);finish();reveal()});
+      }
+    }
+    </script>
+  </body>
+</html>

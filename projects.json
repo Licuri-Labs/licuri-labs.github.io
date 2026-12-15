@@ -1,0 +1,55 @@
+{
+  "estagios": ["Ideia", "Validação", "Protótipo", "MVP", "No ar"],
+  "projetos": [
+    {
+      "nome": "Tutor Algébrico",
+      "linha": "Educação",
+      "estagio": 3,
+      "nota": "MVP funcional, piloto com alunos planejado",
+      "resumo": "PWA que funciona sem internet e guia alunos do ensino médio na álgebra passo a passo. Valida cada passo, dá uma dica quando o aluno erra e entrega ao professor um relatório com os erros mais frequentes da turma.",
+      "stack": ["React", "TypeScript", "FastAPI", "IndexedDB", "Docker"],
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "nome": "AdaptaLearn",
+      "linha": "Educação",
+      "estagio": 3,
+      "nota": "MVP funcional, ciclo encerrado",
+      "resumo": "Plataforma de aprendizagem personalizada com IA: agentes acompanham o estudo, adaptam o conteúdo ao ritmo de cada aluno e funcionam também num app móvel.",
+      "stack": ["FastAPI", "Flutter", "PostgreSQL", "Gemini"],
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "nome": "Matemática para o ENEM",
+      "linha": "Educação",
+      "estagio": 0,
+      "nota": "Em concepção",
+      "resumo": "Sucessor do AdaptaLearn, focado em alunos de cursinho que se preparam para a prova de matemática do ENEM.",
+      "stack": [],
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "nome": "Carona",
+      "linha": "Mobilidade",
+      "estagio": 2,
+      "nota": "Prova de conceito, 2025",
+      "resumo": "App e API para pedir e aceitar caronas em tempo real. Serviu de referência para um projeto de transporte da assistência social submetido ao Programa Centelha 3.",
+      "stack": ["Python", "Flutter"],
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "nome": "Irrigaia",
+      "linha": "Água e agro",
+      "estagio": 1,
+      "nota": "Ideia em validação",
+      "resumo": "Irrigação de precisão por zona, a partir de imagens do solo, para a fruticultura irrigada do Vale do São Francisco: cada área recebe a água de que precisa.",
+      "stack": [],
+      "repo": "",
+      "demo": ""
+    }
+  ]
+}
