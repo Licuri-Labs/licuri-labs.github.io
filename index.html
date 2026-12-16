@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Licuri Labs</title>
-    <meta name="description" content="Licuri Labs é um estúdio de startups de Maceió que cria produtos digitais a partir de problemas reais do Nordeste.">
+    <meta name="description" content="Licuri Labs é uma empresa de desenvolvimento de software de Maceió que concebe, desenvolve e valida produtos digitais voltados a problemas do Nordeste.">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,7 +72,7 @@
       <div class="wrap">
         <h1>Fazer existir o que ainda não existe.</h1>
         <div class="sub">
-          <p>Estúdio de startups de Maceió. Partimos de problemas reais do Nordeste, construímos do zero e só fazemos crescer o que se prova.</p>
+          <p>Empresa de desenvolvimento de software de Maceió. Concebemos, desenvolvemos e validamos produtos digitais para problemas do Nordeste, e só ampliamos o que se prova com os usuários.</p>
           <span class="status"><span class="dot"></span>Aceitando novos projetos para 2027</span>
         </div>
       </div>
@@ -122,6 +122,7 @@
       .how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;border-top:1px solid var(--line);padding-top:32px}
       .how h3{font-size:19px;letter-spacing:-.01em;margin-bottom:8px}
       .how p{margin:0;color:var(--muted);font-size:15px}
+      .lede{color:var(--muted);max-width:60ch;margin:0 0 32px}
       @media(max-width:900px){.how{grid-template-columns:repeat(2,minmax(0,1fr))}}
       @media(max-width:520px){.how{grid-template-columns:1fr}}
     </style>
@@ -129,11 +130,12 @@
     <section class="sec" id="como">
       <div class="wrap">
         <div class="head"><h2>Como trabalhamos</h2></div>
+        <p class="lede">O nome vem do licuri, palmeira nativa da Caatinga que frutifica no semiárido. É o nosso jeito de trabalhar: recursos enxutos e validação antes de ampliar.</p>
         <div class="how">
-          <div><h3>Problema antes de tecnologia</h3><p>Cada projeto nasce de uma dor observada de perto, não de uma ferramenta procurando uso.</p></div>
-          <div><h3>MVP enxuto</h3><p>Entregamos o mínimo que testa a hipótese e decidimos com dados se vale crescer.</p></div>
-          <div><h3>Base reaproveitada</h3><p>Apps em Flutter, APIs em FastAPI, IA aplicada e funcionamento sem internet passam de um projeto para o outro.</p></div>
-          <div><h3>Acessibilidade por padrão</h3><p>Produtos pensados também para pessoas com deficiência, desde o primeiro protótipo.</p></div>
+          <div><h3>Orientação ao problema</h3><p>As decisões técnicas partem de necessidades observadas de perto, não de uma ferramenta procurando uso.</p></div>
+          <div><h3>Entregas incrementais</h3><p>A primeira entrega é o mínimo que testa as hipóteses. Os incrementos seguintes são definidos com dados de uso.</p></div>
+          <div><h3>Acessibilidade desde a concepção</h3><p>Recursos para pessoas com deficiência entram desde o primeiro protótipo, não como etapa final.</p></div>
+          <div><h3>Continuidade</h3><p>Decisões registradas por escrito, testes automatizados e infraestrutura em provedores consolidados, para o sistema durar além do contrato.</p></div>
         </div>
       </div>
     </section>
@@ -156,13 +158,13 @@
       <div class="wrap">
         <div class="head"><h2>Quem está por trás</h2></div>
         <div class="fund">
-          <div><h3>Karllisson Henrique</h3><p class="bio">Fundador, desenvolvedor full-stack e estudante de Engenharia da Computação na UFAL.</p></div>
+          <div><h3>Karllisson Henrique</h3><p class="bio">Fundador e diretor técnico da Licuri Labs.</p></div>
           <div>
             <ul class="exp">
-              <li><span class="org">Toca / UFAL</span><span><strong>Acessibilidade em acervos culturais.</strong> App e sistema de gestão para acessibilidade em museus de Maceió.</span></li>
-              <li><span class="org">NEES / UFAL</span><span><strong>Validação de publicações digitais.</strong> Validador automático de obras EPUB, com verificação estrutural, proteção contra arquivos maliciosos e veredito com evidência auditável.</span></li>
-              <li><span class="org">EASY / UFAL</span><span><strong>Automação judicial.</strong> Automações de ponta a ponta para a Justiça Federal em Alagoas.</span></li>
-              <li><span class="org">Doity</span><span><strong>Plataformas de eventos.</strong> Checkout unificado e pipelines de relatórios financeiros.</span></li>
+              <li><span class="org">TATU</span><span><strong>Acessibilidade em museus de Maceió.</strong> Visita guiada para pessoas com deficiência auditiva e visual e o Acervus, sistema de gestão de obras.</span></li>
+              <li><span class="org">Valide Leitor</span><span><strong>Validação de obras digitais.</strong> Verifica se as obras enviadas por editoras abrem no leitor oficial e registra o resultado.</span></li>
+              <li><span class="org">Justiça Federal em Alagoas</span><span><strong>Automação judicial.</strong> Fluxos judiciais automatizados de ponta a ponta.</span></li>
+              <li><span class="org">Doity</span><span><strong>Plataforma de eventos.</strong> Checkout unificado e relatórios financeiros automatizados.</span></li>
             </ul>
             <p class="stackline">Python, PHP, Java, Dart/Flutter, TypeScript, PostgreSQL, MySQL, Docker e IA generativa.</p>
           </div>
@@ -180,9 +182,10 @@
     <section class="cta" id="contato">
       <div class="wrap">
         <h2>Tem um problema que ainda não tem solução?</h2>
+        <p class="lede" style="margin:16px 0 0">Fale com a gente para agendar uma conversa ou pedir uma proposta comercial.</p>
         <div class="acts">
-          <a class="pill ouro" href="https://www.linkedin.com/in/karllisson-henrique">Falar pelo LinkedIn</a>
-          <a class="pill" href="https://github.com/Licuri-Labs">Ver no GitHub</a>
+          <a class="pill ouro" href="mailto:licurilabs@gmail.com">licurilabs@gmail.com</a>
+          <a class="pill" href="https://www.linkedin.com/in/karllisson-henrique">Falar pelo LinkedIn</a>
         </div>
       </div>
     </section>
